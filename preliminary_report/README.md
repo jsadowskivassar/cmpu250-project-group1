@@ -4,9 +4,6 @@ This folder contains the draft of our preliminary analysis and the code we used 
 
 ## Draft Report
 
-**Title:** *Evaluating Potential Bias in MLB Prospect Rankings*
-**Authors:** Miller Young, Jack Sadowski, and Dash Edwards
-
 The draft asks whether FanGraphs' prospect evaluations (*The Board*) systematically misjudge certain kinds of players. We compare each prospect's **Future Value (FV)** rating with his actual MLB performance (**Average WAR**) and test which player characteristics are associated with outperforming or underperforming that rating.
 
 The report includes:
