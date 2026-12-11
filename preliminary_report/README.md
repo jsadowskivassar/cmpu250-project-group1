@@ -6,15 +6,6 @@ This folder contains the draft of our preliminary analysis and the code we used 
 
 The draft asks whether FanGraphs' prospect evaluations (*The Board*) systematically misjudge certain kinds of players. We compare each prospect's **Future Value (FV)** rating with his actual MLB performance (**Average WAR**) and test which player characteristics are associated with outperforming or underperforming that rating.
 
-The report includes:
-- **Introduction:** motivation and background literature (Sims & Addona, 2016; Gentile, 2022)
-- **Research questions and expectations:**
-  1. *Systemic background biases:* age, developmental background (high school, college, international), signing bonus, and Risk
-  2. *Biometric archetypes:* height and weight relative to position
-  3. *"Stuff" vs. "feel":* raw measurable tools vs. functional baseball skills
-- **Data and data preparation:** FanGraphs rankings (2020–2023) merged with MLB WAR (2020–2026), cleaned from 4,896 rows to 2,450 unique prospects with 45 variables
-- **Methods, results, discussion, limitations, and conclusion**
-
 ## Model-Fitting Code
 
 The notebook fits ordinary least squares (OLS) regression models:
