@@ -17,7 +17,7 @@ Older prospects consistently outperformed their FV. FanGraphs' Risk ratings and 
 
 | Location | Contents |
 |----------|----------|
-| `code/` | All project code: data cleaning, exploratory analysis, and model fitting |
+| `all_code/` | All project code: data cleaning, exploratory analysis, and model fitting |
 | `data/` | Raw and cleaned datasets, plus the codebook in `data/README.md` |
 | `eda/` | Exploratory data analysis notebook, which also cleans the data |
 | `proposal/` | Project proposal |
